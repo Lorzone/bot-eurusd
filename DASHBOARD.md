@@ -1,5 +1,5 @@
 # Bot paper — confronto
-_Aggiornato 2026-11-29 10:31 UTC · in gara dal 2026-11-04_
+_Aggiornato 2026-11-29 11:01 UTC · in gara dal 2026-11-04_
 
 | Bot | Strategia | Saldo | Equity | Challenge | Trade | Trade/sett (atteso) | R medio (atteso) | Aperte |
 |---|---|---|---|---|---|---|---|---|
@@ -26,3 +26,9 @@ _Atteso = backtest 2024-2026 con lo stesso motore. Con pochi trade la differenza
 - [C] 2026-11-06 23:00 LONG GBPUSD (pullback) saltato: venerdì sera / weekend
 - [D] 2026-11-10 10:00 SHORT EURUSD (pullback) saltato: rischio aperto totale al massimo (2.25%)
 
+## Prossime notizie ad alto impatto (UTC)
+- Tue 01 08:15 · AUD · RBA Gov Bullock Speaks
+- Wed 02 00:30 · AUD · GDP q/q
+- Fri 04 13:30 · USD · Average Hourly Earnings m/m
+- Fri 04 13:30 · USD · Non-Farm Employment Change
+- Fri 04 13:30 · USD · Unemployment Rate
