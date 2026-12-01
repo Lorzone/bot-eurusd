@@ -1,12 +1,12 @@
 # Bot paper — confronto
-_Aggiornato 2026-12-01 04:31 UTC · in gara dal 2026-11-04_
+_Aggiornato 2026-12-01 05:01 UTC · in gara dal 2026-11-04_
 
 | Bot | Strategia | Saldo | Equity | Challenge | Trade | Trade/sett (atteso) | R medio (atteso) | Aperte |
 |---|---|---|---|---|---|---|---|---|
 | **A** | Pullback EURUSD (riferimento) | 104,344$ (+4.34%) | 104,344$ | in corso | 4 | 1.1 (1.08) | +1.10 (0.153) | 0 |
-| **B** | Pullback + breakout EURUSD | 103,113$ (+3.11%) | 103,769$ | in corso | 8 | 2.2 (2.09) | +0.54 (0.16) | 1 |
+| **B** | Pullback + breakout EURUSD | 103,113$ (+3.11%) | 103,858$ | in corso | 8 | 2.2 (2.09) | +0.54 (0.16) | 1 |
 | **C** | Pullback EURUSD + GBPUSD + AUDUSD | 103,690$ (+3.69%) | 103,690$ | in corso | 9 | 2.4 (3.33) | +0.58 (0.124) | 0 |
-| **D** | Pullback + breakout EURUSD + breakout oro | 102,052$ (+2.05%) | 102,808$ | in corso | 11 | 3.0 (3.08) | +0.26 (0.126) | 2 |
+| **D** | Pullback + breakout EURUSD + breakout oro | 102,052$ (+2.05%) | 102,895$ | in corso | 11 | 3.0 (3.08) | +0.26 (0.126) | 2 |
 | **E** | Nasdaq 100: continuazione prima ora (intraday) | 100,577$ (+0.58%) | 100,577$ | in corso | 12 | 3.5 (3.81) | +0.07 (0.112) | 0 |
 
 _Atteso = backtest 2024-2026 con lo stesso motore. Con pochi trade la differenza è normale: conta dopo almeno 20-30 trade._
